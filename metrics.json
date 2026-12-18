@@ -1,0 +1,72 @@
+{
+  "threshold_clean": {
+    "n": 14,
+    "tp": 1,
+    "fp": 4,
+    "fn": 4,
+    "tn": 5,
+    "accuracy": 0.42857142857142855,
+    "precision": 0.2,
+    "recall": 0.2,
+    "three_class_accuracy": 0.35714285714285715,
+    "feasible": 14,
+    "flagged": 5,
+    "advised": 5,
+    "liters": 1510,
+    "mean_liters": 107.85714285714286
+  },
+  "threshold_difficult": {
+    "n": 14,
+    "tp": 1,
+    "fp": 3,
+    "fn": 4,
+    "tn": 6,
+    "accuracy": 0.5,
+    "precision": 0.25,
+    "recall": 0.2,
+    "three_class_accuracy": 0.42857142857142855,
+    "feasible": 14,
+    "flagged": 4,
+    "advised": 4,
+    "liters": 1510,
+    "mean_liters": 107.85714285714286
+  },
+  "dbn_clean": {
+    "n": 14,
+    "tp": 3,
+    "fp": 0,
+    "fn": 2,
+    "tn": 9,
+    "accuracy": 0.8571428571428571,
+    "precision": 1.0,
+    "recall": 0.6,
+    "three_class_accuracy": 0.6428571428571429,
+    "feasible": 14,
+    "flagged": 3,
+    "advised": 3,
+    "liters": 1120,
+    "mean_liters": 80.0
+  },
+  "dbn_difficult": {
+    "n": 14,
+    "tp": 0,
+    "fp": 0,
+    "fn": 5,
+    "tn": 9,
+    "accuracy": 0.6428571428571429,
+    "precision": null,
+    "recall": 0.0,
+    "three_class_accuracy": 0.42857142857142855,
+    "feasible": 14,
+    "flagged": 0,
+    "advised": 0,
+    "liters": 1120,
+    "mean_liters": 80.0
+  },
+  "matched_plans": {
+    "n": 14,
+    "baseline_liters": 1510,
+    "optimized_liters": 1120,
+    "estimated_reduction": 0.2582781456953642
+  }
+}
